@@ -1,0 +1,26 @@
+{
+  "name": "code-security-analyzer",
+  "displayName": "AI Security + Compliance Assistant",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.80.0" },
+  "main": "./out/extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      {"command": "code-security-analyzer.scanFile", "title": "Scan File"},
+      {"command": "code-security-analyzer.showDashboard", "title": "Show Security Dashboard"},
+      {"command": "code-security-analyzer.exportReport", "title": "Export Report"}
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}
